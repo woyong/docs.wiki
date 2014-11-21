@@ -7,5 +7,5 @@
 [post_pic_moment]: https://github.com/woyong/docs/wiki/PicMoment
 
 * [发布视频Moment][post_video_moment]
-
+[post_video_moment]:https://github.com/woyong/docs/wiki/Home
 
