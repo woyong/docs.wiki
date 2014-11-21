@@ -2,9 +2,12 @@
 * [手机获取验证码][get_mobile_authorization]
 [get_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
 * [手机号码确认验证码][put_mobile_authorization]
-[get_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
+[put_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
+
 # 设备
+
 # 用户联系人
+
 # Moment
 * [获取timeline][timeline]
 
