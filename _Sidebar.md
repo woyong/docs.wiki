@@ -11,12 +11,18 @@
 
 * [邮箱注册][post_accounts_email]
 
+* [邮箱找回密码][forgot_password_email]
+
+* [手机找回密码][forgot_password_mobile]
+
 [get_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
 [put_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
 [post_accounts_mobile]:https://github.com/woyong/docs/wiki/Home
 [get_email_confirmation]:https://github.com/woyong/docs/wiki/Home
 [put_email_confirmation]:https://github.com/woyong/docs/wiki/Home
 [post_accounts_email]:https://github.com/woyong/docs/wiki/Home
+[forgot_password_email]:https://github.com/woyong/docs/wiki/Home
+[forgot_password_mobile]:https://github.com/woyong/docs/wiki/Home
 
 # 设备
 
