@@ -3,6 +3,8 @@
 [get_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
 * [手机号码确认验证码][put_mobile_authorization]
 [put_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
+* [手机号码注册][post_accounts_mobile]
+[post_accounts_mobile]:https://github.com/woyong/docs/wiki/Home
 
 # 设备
 
