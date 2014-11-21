@@ -1,4 +1,4 @@
-## 获取timeline
+
 
     GET /user/moment
 
