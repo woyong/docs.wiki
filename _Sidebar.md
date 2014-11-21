@@ -1,10 +1,22 @@
 # 账户
 * [手机获取验证码][get_mobile_authorization]
-[get_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
+
 * [手机号码确认验证码][put_mobile_authorization]
-[put_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
+
 * [手机号码注册][post_accounts_mobile]
+
+* [邮箱获取验证码][get_email_confirmation]
+
+* [确认邮箱验证码][put_email_confirmation]
+
+* [邮箱注册][post_accounts_email]
+
+[get_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
+[put_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
 [post_accounts_mobile]:https://github.com/woyong/docs/wiki/Home
+[get_email_confirmation]:https://github.com/woyong/docs/wiki/Home
+[put_email_confirmation]:https://github.com/woyong/docs/wiki/Home
+[post_accounts_email]:https://github.com/woyong/docs/wiki/Home
 
 # 设备
 
