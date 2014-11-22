@@ -1,4 +1,4 @@
-# 账户
+# 账户注册/找回密码
 * [手机获取验证码][get_mobile_authorization]
 
 * [手机号码确认验证码][put_mobile_authorization]
