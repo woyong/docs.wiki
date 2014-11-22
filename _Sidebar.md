@@ -1,9 +1,7 @@
 # OAuth
 * [OAuth][oauth2_accesstoken]
 
-# 七牛
-* [获取qiniu上传token][qiniu_uptoken]
-  [qiniu_uptoken]:https://github.com/woyong/docs/wiki/获取qiniu上传token
+
 
 # 账户注册/找回密码
 * [手机获取验证码][get_mobile_authorization]
@@ -63,6 +61,11 @@
 * [百度推送绑定用户信息][baidu_push]
 
 [baidu_push]:https://github.com/woyong/docs/wiki/用户帐号绑定baidu推送channel
+
+# 七牛
+* [获取qiniu上传token][qiniu_uptoken]
+  [qiniu_uptoken]:https://github.com/woyong/docs/wiki/获取qiniu上传token
+
 # Moment
 * [获取timeline][timeline]
 
