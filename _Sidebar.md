@@ -65,7 +65,10 @@
 [timeline]: https://github.com/woyong/docs/wiki/TimeLine
 
 * [发布图片Moment][post_pic_moment]
-[post_pic_moment]: https://github.com/woyong/docs/wiki/PicMoment
+[post_pic_moment]: https://github.com/woyong/docs/wiki/发布图片Moment
 
 * [发布视频Moment][post_video_moment]
-[post_video_moment]:https://github.com/woyong/docs/wiki/Home
+[post_video_moment]:https://github.com/woyong/docs/wiki/发布视频Moment
+
+* [评论Moment][post_moment_review]
+[post_moment_review]::https://github.com/woyong/docs/wiki/评论Moment
