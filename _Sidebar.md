@@ -30,6 +30,10 @@
 
 # 设备
 
+* [用户绑定设备][user_device_combine]
+
+[user_device_combine]:https://github.com/woyong/docs/wiki/Home
+
 # 用户信息/联系人
 
 * [登录获取用户信息][get_user_info]
