@@ -1,5 +1,5 @@
 # OAuth
-  [OAuth][oauth2_accesstoken]
+* [OAuth][oauth2_accesstoken]
 # 账户注册/找回密码
 * [手机获取验证码][get_mobile_authorization]
 
