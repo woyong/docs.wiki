@@ -1,3 +1,5 @@
+# OAuth
+  [OAuth][oauth2_accesstoken]
 # 账户注册/找回密码
 * [手机获取验证码][get_mobile_authorization]
 
@@ -23,6 +25,7 @@
 [post_accounts_email]:https://github.com/woyong/docs/wiki/Home
 [forgot_password_email]:https://github.com/woyong/docs/wiki/Home
 [forgot_password_mobile]:https://github.com/woyong/docs/wiki/Home
+[oauth2_accesstoken]:https://github.com/woyong/docs/wiki/Home
 
 # 设备
 
