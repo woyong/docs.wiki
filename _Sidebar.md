@@ -58,7 +58,7 @@
 # 百度推送
 * [百度推送绑定用户信息][baidu_push]
 
-[baidu_push]:https://github.com/woyong/docs/wiki/Home
+[baidu_push]:https://github.com/woyong/docs/wiki/用户帐号绑定baidu推送channel
 # Moment
 * [获取timeline][timeline]
 
