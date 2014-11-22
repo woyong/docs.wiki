@@ -32,6 +32,10 @@
 
 # 用户信息/联系人
 
+# 百度推送
+* [百度推送绑定用户信息][baidu_push]
+
+[baidu_push]:https://github.com/woyong/docs/wiki/Home
 # Moment
 * [获取timeline][timeline]
 
