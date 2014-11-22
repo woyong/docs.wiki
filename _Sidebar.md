@@ -19,14 +19,14 @@
 * [手机找回密码][forgot_password_mobile]
 
 [get_mobile_authorization]:https://github.com/woyong/docs/wiki/%E6%89%8B%E6%9C%BA%E8%8E%B7%E5%8F%96%E9%AA%8C%E8%AF%81%E7%A0%81
-[put_mobile_authorization]:https://github.com/woyong/docs/wiki/Home
-[post_accounts_mobile]:https://github.com/woyong/docs/wiki/Home
-[get_email_confirmation]:https://github.com/woyong/docs/wiki/Home
-[put_email_confirmation]:https://github.com/woyong/docs/wiki/Home
-[post_accounts_email]:https://github.com/woyong/docs/wiki/Home
-[forgot_password_email]:https://github.com/woyong/docs/wiki/Home
-[forgot_password_mobile]:https://github.com/woyong/docs/wiki/Home
-[oauth2_accesstoken]:https://github.com/woyong/docs/wiki/Home
+[put_mobile_authorization]:https://github.com/woyong/docs/wiki/%E7%A1%AE%E8%AE%A4%E6%89%8B%E6%9C%BA%E9%AA%8C%E8%AF%81%E7%A0%81
+[post_accounts_mobile]:https://github.com/woyong/docs/wiki/手机号码注册账户
+[get_email_confirmation]:https://github.com/woyong/docs/wiki/邮箱获取验证码
+[put_email_confirmation]:https://github.com/woyong/docs/wiki/确认邮箱验证码
+[post_accounts_email]:https://github.com/woyong/docs/wiki/邮箱注册帐号
+[forgot_password_email]:https://github.com/woyong/docs/wiki/邮箱找回密码
+[forgot_password_mobile]:https://github.com/woyong/docs/wiki/手机找回密码
+[oauth2_accesstoken]:https://github.com/woyong/docs/wiki/OAuth
 
 # 设备
 
