@@ -1,6 +1,10 @@
 # OAuth
 * [OAuth][oauth2_accesstoken]
 
+# 七牛
+* [获取qiniu上传token][qiniu_uptoken]
+  [qiniu_uptoken]:https://github.com/woyong/docs/wiki/获取qiniu上传token
+
 # 账户注册/找回密码
 * [手机获取验证码][get_mobile_authorization]
 
@@ -52,8 +56,8 @@
 [put_user_info]:https://github.com/woyong/docs/wiki/用户修改个人信息
 [post_user_contact]:https://github.com/woyong/docs/wiki/用户添加联系人
 [del_user_contact]:https://github.com/woyong/docs/wiki/用户删除联系人
-[get_contact_confirmation]:https://github.com/woyong/docs/wiki/Home
-[accept_contact_confirmation]:https://github.com/woyong/docs/wiki/Home
+[get_contact_confirmation]:https://github.com/woyong/docs/wiki/用户查询好友申请信息
+[accept_contact_confirmation]:https://github.com/woyong/docs/wiki/用户接受好友申请
 
 # 百度推送
 * [百度推送绑定用户信息][baidu_push]
