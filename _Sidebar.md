@@ -78,4 +78,4 @@
 [post_video_moment]:https://github.com/woyong/docs/wiki/发布视频Moment
 
 * [评论Moment][post_moment_review]
-[post_moment_review]::https://github.com/woyong/docs/wiki/评论Moment
+[post_moment_review]:https://github.com/woyong/docs/wiki/评论Moment
