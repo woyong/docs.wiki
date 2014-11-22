@@ -32,7 +32,7 @@
 
 * [用户绑定设备][user_device_combine]
 
-[user_device_combine]:https://github.com/woyong/docs/wiki/Home
+[user_device_combine]:https://github.com/woyong/docs/wiki/用户绑定设备
 
 # 用户信息/联系人
 
