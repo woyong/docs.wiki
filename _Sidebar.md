@@ -26,7 +26,7 @@
 
 # 设备
 
-# 用户联系人
+# 用户信息/联系人
 
 # Moment
 * [获取timeline][timeline]
