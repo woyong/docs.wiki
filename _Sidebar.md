@@ -32,6 +32,21 @@
 
 # 用户信息/联系人
 
+* [登录获取用户信息][get_user_info]
+* [修改用户信息][put_user_info]
+* [用户添加联系人][post_user_contact]
+* [用户删除联系人][del_user_contact]
+
+* [用户查询好友申请信息][get_contact_confirmation]
+* [用户接受好友申请][accept_contact_confirmation]
+
+[get_user_info]:https://github.com/woyong/docs/wiki/Home
+[put_user_info]:https://github.com/woyong/docs/wiki/Home
+[post_user_contact]:https://github.com/woyong/docs/wiki/Home
+[del_user_contact]:https://github.com/woyong/docs/wiki/Home
+[get_contact_confirmation]:https://github.com/woyong/docs/wiki/Home
+[accept_contact_confirmation]:https://github.com/woyong/docs/wiki/Home
+
 # 百度推送
 * [百度推送绑定用户信息][baidu_push]
 
@@ -46,4 +61,3 @@
 
 * [发布视频Moment][post_video_moment]
 [post_video_moment]:https://github.com/woyong/docs/wiki/Home
-
