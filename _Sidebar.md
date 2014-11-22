@@ -48,8 +48,8 @@
 
 * [用户接受好友申请][accept_contact_confirmation]
 
-[get_user_info]:https://github.com/woyong/docs/wiki/Home
-[put_user_info]:https://github.com/woyong/docs/wiki/Home
+[get_user_info]:https://github.com/woyong/docs/wiki/%E7%99%BB%E5%BD%95%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E4%BF%A1%E6%81%AF
+[put_user_info]:https://github.com/woyong/docs/wiki/用户修改个人信息
 [post_user_contact]:https://github.com/woyong/docs/wiki/Home
 [del_user_contact]:https://github.com/woyong/docs/wiki/Home
 [get_contact_confirmation]:https://github.com/woyong/docs/wiki/Home
