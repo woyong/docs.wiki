@@ -10,4 +10,4 @@
 
 ---
 七牛编程模型请[参考][ref]
-[ref]::http://developer.qiniu.com/docs/v6/api/overview/programming-model.html
+[ref]:http://developer.qiniu.com/docs/v6/api/overview/programming-model.html
