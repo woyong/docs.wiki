@@ -50,12 +50,15 @@
 
 * [用户接受好友申请][accept_contact_confirmation]
 
+* [用户设置联系人隐私权限][put_contact_privacy]
+
 [get_user_info]:https://github.com/woyong/docs/wiki/%E7%99%BB%E5%BD%95%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E4%BF%A1%E6%81%AF
 [put_user_info]:https://github.com/woyong/docs/wiki/用户修改个人信息
 [post_user_contact]:https://github.com/woyong/docs/wiki/用户添加联系人
 [del_user_contact]:https://github.com/woyong/docs/wiki/用户删除联系人
 [get_contact_confirmation]:https://github.com/woyong/docs/wiki/用户查询好友申请信息
 [accept_contact_confirmation]:https://github.com/woyong/docs/wiki/用户接受好友申请
+[put_contact_privacy]:https://github.com/woyong/docs/wiki/用户设置联系人隐私权限
 
 # 百度推送
 * [百度推送绑定用户信息][baidu_push]
