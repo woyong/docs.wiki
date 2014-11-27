@@ -11,7 +11,7 @@
 | page | string | 页数 |
 
 ---  
-1.moment_id不为空， 返回指定moment id的Moment， 这时参数<username/id> 无效.
+1.moment_id不为空， 返回指定moment id的Moment， 这时参数username/id无效.
 
 2.moment id不存在的情况下, 如果username为空，id不为空， 则返回所有发送给id的Moment.
   如果id为空, username不为空， 则返回username发布的所有Moment. 如果username/id都
