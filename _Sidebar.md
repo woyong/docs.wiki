@@ -77,6 +77,12 @@
 
 [timeline]: https://github.com/woyong/docs/wiki/TimeLine
 
+* [获取联系人发布的Moment][get_user_moment]
+
+[get_user_moment]: https://github.com/woyong/docs/wiki/获取联系人发布的Moment
+
+[timeline]: https://github.com/woyong/docs/wiki/TimeLine
+
 * [发布图片Moment][post_pic_moment]
 [post_pic_moment]: https://github.com/woyong/docs/wiki/发布图片Moment
 
