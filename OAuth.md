@@ -13,9 +13,9 @@
 **Response**
 ```python
 {  
-   "access_token":"8ed5fec5846e4cd850ff92937d4a423b2ef159d5",
-   "token_type":"Bearer",
-   "expires_in":2591999,
+   "access_token":"", #身份验证token
+   "token_type":"Bearer",#token类型
+   "expires_in":2591999,# token时效
    "scope":"read"
 }
 ```
