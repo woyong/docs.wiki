@@ -15,7 +15,7 @@
 {  
    "access_token":"", #身份验证token
    "token_type":"Bearer",#token类型
-   "expires_in":2591999,# token时效
+   "expires_in":2591999, #token有效时间
    "scope":"read"
 }
 ```
