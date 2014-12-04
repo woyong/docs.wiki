@@ -53,6 +53,8 @@
 * [用户设置联系人隐私信息权限][put_contact_privacy]
 
 * [用户查找联系人隐私信息权限][get_contact_privacy]
+* [用户根据手机通讯录查询联系人注册信息][get_contact_comparison]
+[get_contact_comparison]:https://github.com/woyong/docs/wiki/用户根据手机通讯录查询联系人注册信息
 
 [get_user_info]:https://github.com/woyong/docs/wiki/%E7%99%BB%E5%BD%95%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E4%BF%A1%E6%81%AF
 [put_user_info]:https://github.com/woyong/docs/wiki/用户修改个人信息
