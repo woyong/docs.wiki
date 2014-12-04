@@ -91,6 +91,8 @@
 
 * [评论Moment][post_moment_review]
 [post_moment_review]:https://github.com/woyong/docs/wiki/评论Moment
+* [删除评论][delete_moment_review]
+[delete_moment_review]:https://github.com/woyong/docs/wiki/删除评论
 
 # 消息推送
 * [推送信息格式][push_moment_format]
