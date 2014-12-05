@@ -99,3 +99,7 @@
 # 消息推送
 * [推送信息格式][push_moment_format]
 [push_moment_format]:https://github.com/woyong/docs/wiki/推送信息格式
+
+# 天气预报
+* [天气预报][weather]
+[weather]:https://github.com/woyong/docs/wiki/天气预报
