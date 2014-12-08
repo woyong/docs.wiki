@@ -1,6 +1,6 @@
-# 响应码
-* [响应码][error_code]
-[error_code]:https://github.com/woyong/docs/wiki/响应码
+# 状态码
+* [状态码][error_code]
+[error_code]:https://github.com/woyong/docs/wiki/状态码
 
 # OAuth
 * [OAuth][oauth2_accesstoken]
