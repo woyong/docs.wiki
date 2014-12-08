@@ -1,9 +1,11 @@
+# 错误码
+* [错误码][error_code]
+[error_code]:https://github.com/woyong/docs/wiki/错误码
+
 # OAuth
 * [OAuth][oauth2_accesstoken]
 
-# 错误码
-* [error_code][error_code]
-[error_code]:https://github.com/woyong/docs/wiki/错误码
+
 
 
 # 账户注册/找回密码
