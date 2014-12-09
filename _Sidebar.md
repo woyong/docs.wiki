@@ -105,6 +105,10 @@
 * [推送信息格式][push_moment_format]
 [push_moment_format]:https://github.com/woyong/docs/wiki/推送信息格式
 
+# 云通讯
+* [获取云通讯帐号信息][voip]
+[voip]:https://github.com/woyong/docs/wiki/获取云通讯帐号信息
+
 # 天气预报
 * [天气预报][weather]
 [weather]:https://github.com/woyong/docs/wiki/天气预报
