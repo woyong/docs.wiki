@@ -101,6 +101,9 @@
 * [删除评论][delete_moment_review]
 [delete_moment_review]:https://github.com/woyong/docs/wiki/删除评论
 
+* [根据id查询moment][get_user_moment_by_id]
+[get_user_moment_by_id]:https://github.com/woyong/docs/wiki/根据id查询moment
+
 # 消息推送
 * [推送信息格式][push_moment_format]
 [push_moment_format]:https://github.com/woyong/docs/wiki/推送信息格式
