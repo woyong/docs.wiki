@@ -25,7 +25,20 @@
       },
       "media":[  
          {  
-            …
+            "id":47,
+            "type":0,
+            "status":0,
+            "size":153104,
+            "photo":{  
+               "id":47,
+               "width":485,
+               "height":640,
+               "timestamp":"",
+               "qiniu_origin":"",
+               "qiniu_small_thumb":"",
+               "qiniu_thumb":"",
+               "digest":""
+            }
          }
       ],
       "description":"",
