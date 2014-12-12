@@ -51,6 +51,9 @@
 
 * [用户删除联系人][del_user_contact]
 
+* [用户获取联系人列表][contact_list]
+[contact_list]:https://github.com/woyong/docs/wiki/用户获取联系人列表
+
 * [用户查询好友申请信息][get_contact_confirmation]
 
 * [用户接受好友申请][accept_contact_confirmation]
