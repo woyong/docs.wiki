@@ -104,6 +104,8 @@
 * [根据id查询moment][get_user_moment_by_id]
 [get_user_moment_by_id]:https://github.com/woyong/docs/wiki/根据id查询moment
 
+* [赞Media][media_vote]
+[media_vote]:https://github.com/woyong/docs/wiki/赞Media
 # 消息推送
 * [推送信息格式][push_moment_format]
 [push_moment_format]:https://github.com/woyong/docs/wiki/推送信息格式
