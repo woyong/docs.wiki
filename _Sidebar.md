@@ -109,6 +109,9 @@
 
 * [赞Media][media_vote]
 [media_vote]:https://github.com/woyong/docs/wiki/赞Media
+* [删除视频图片][media_delete]
+[media_delete]:https://github.com/woyong/docs/wiki/删除视频图片
+
 # 消息推送
 * [推送信息格式][push_moment_format]
 [push_moment_format]:https://github.com/woyong/docs/wiki/推送信息格式
