@@ -25,6 +25,9 @@
 
 * [手机找回密码][forgot_password_mobile]
 
+* [用户修改密码][password_reset]
+[password_reset]:https://github.com/woyong/docs/wiki/用户修改密码
+
 [get_mobile_authorization]:https://github.com/woyong/docs/wiki/%E6%89%8B%E6%9C%BA%E8%8E%B7%E5%8F%96%E9%AA%8C%E8%AF%81%E7%A0%81
 [put_mobile_authorization]:https://github.com/woyong/docs/wiki/%E7%A1%AE%E8%AE%A4%E6%89%8B%E6%9C%BA%E9%AA%8C%E8%AF%81%E7%A0%81
 [post_accounts_mobile]:https://github.com/woyong/docs/wiki/手机号码注册账户
