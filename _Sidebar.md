@@ -64,6 +64,7 @@
 * [用户设置联系人隐私信息权限][put_contact_privacy]
 
 * [用户查找联系人隐私信息权限][get_contact_privacy]
+* [获取设备管理员列表][get_device_admin]
 * [用户根据手机通讯录查询联系人注册信息][get_contact_comparison]
 [get_contact_comparison]:https://github.com/woyong/docs/wiki/用户根据手机通讯录查询联系人注册信息
 
@@ -75,6 +76,7 @@
 [accept_contact_confirmation]:https://github.com/woyong/docs/wiki/用户接受好友申请
 [put_contact_privacy]:https://github.com/woyong/docs/wiki/用户设置联系人隐私权限
 [get_contact_privacy]:https://github.com/woyong/docs/wiki/用户查找联系人隐私信息权限
+[get_device_admin]:https://github.com/woyong/docs/wiki/获取设备管理员列表
 
 # 百度推送
 * [百度推送绑定用户信息][baidu_push]
