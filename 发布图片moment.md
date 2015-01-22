@@ -10,3 +10,4 @@
 | slug | string | **required.** moment 唯一标识 |  
 | photo | string | **required.** moment图片key集合, 多个key以','隔开|  
 | audio | string | moment 语音描述, 目前只支持一个 |  
+| source | int | moment来源, (1.代表android客户端, 2.代表ios客户端, 3. 代表微信) |
