@@ -13,7 +13,9 @@
 | source | int | moment来源, (1.代表android客户端, 2.代表ios客户端, 3. 代表微信) |
 
 
-返回值，解析成对象：NetStatus{
+返回值，解析成对象：
+
+NetStatus{
     status_code=201,
     detail='success.'
 }: NetPushMoment{
