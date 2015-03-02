@@ -68,7 +68,6 @@
     ],
     desc='',
     reviews=[
-        
     ],
     devices=[
         BaseData{
@@ -76,7 +75,6 @@
             isSelected=false,
             isApplyType=false,
             mApplyList=[
-                
             ],
             created=0,
             confirm_url='null'
