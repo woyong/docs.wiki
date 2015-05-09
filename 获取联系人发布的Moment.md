@@ -9,6 +9,7 @@
 | id | string | 接收者username |
 | page_size | string | 每页显示数量|  
 | page | string | 页数 |
+| tstp | long | 最新的moment时间 |
 
 ---  
 1.moment_id不为空， 返回指定moment id的Moment， 这时参数username/id无效.
