@@ -59,6 +59,9 @@
 
 * [用户删除联系人][del_user_contact]
 
+* [用户删除多个联系人][del_user_contacts]
+[del_user_contacts]:https://github.com/woyong/docs/wiki/用户删除多个联系人
+
 * [用户获取联系人列表][contact_list]
 [contact_list]:https://github.com/woyong/docs/wiki/用户获取联系人列表
 
