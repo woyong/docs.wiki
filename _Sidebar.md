@@ -54,6 +54,9 @@
 
 * [用户添加联系人][post_user_contact]
 
+* [用户添加多个联系人][post_user_contacts]
+[post_user_contacts]:https://github.com/woyong/docs/wiki/用户添加多个联系人
+
 * [用户删除联系人][del_user_contact]
 
 * [用户获取联系人列表][contact_list]
