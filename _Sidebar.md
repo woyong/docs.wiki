@@ -1,3 +1,8 @@
+
+# 宝贝家
+# [宝贝家发送动态][official_moment]
+[official_moment]:https://github.com/woyong/docs/wiki/宝贝家发布视频/图片动态
+
 # 状态码
 * [状态码][error_code]
 [error_code]:https://github.com/woyong/docs/wiki/状态码
