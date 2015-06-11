@@ -1,6 +1,6 @@
 
 # 宝贝家
-# [宝贝家发送动态][official_moment]
+* [宝贝家发送动态][official_moment]
 [official_moment]:https://github.com/woyong/docs/wiki/宝贝家发布视频、图片动态
 
 # 状态码
