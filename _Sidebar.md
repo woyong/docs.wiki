@@ -123,6 +123,8 @@
 [post_moment_review]:https://github.com/woyong/docs/wiki/评论Moment
 * [删除评论][delete_moment_review]
 [delete_moment_review]:https://github.com/woyong/docs/wiki/删除评论
+* [查看好友Media状态][users_media_info]
+[users_media_info]:https://github.com/woyong/docs/wiki/%E6%9F%A5%E7%9C%8B%E5%A5%BD%E5%8F%8BMedia%E7%8A%B6%E6%80%81
 
 * [根据id查询moment][get_user_moment_by_id]
 [get_user_moment_by_id]:https://github.com/woyong/docs/wiki/根据id查询moment
