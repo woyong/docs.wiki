@@ -1,3 +1,6 @@
+# 趣图
+* [获取趣图模板][get_moments_templates]
+[get_moments_templates]:https://github.com/woyong/docs/wiki/获取趣图模板
 
 # 宝贝家
 * [宝贝家发送动态][official_moment]
