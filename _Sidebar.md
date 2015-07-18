@@ -1,3 +1,8 @@
+# 第三方平台申请松鼠号
+* [申请松鼠号][post_songshu_device]
+[post_songshu_device]:https://github.com/woyong/docs/wiki/申请松鼠号
+
+
 # 趣图
 * [获取趣图模板][get_moments_templates]
 [get_moments_templates]:https://github.com/woyong/docs/wiki/获取趣图模板
