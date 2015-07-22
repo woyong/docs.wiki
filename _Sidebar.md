@@ -156,3 +156,7 @@
 # 天气预报
 * [天气预报][weather]
 [weather]:https://github.com/woyong/docs/wiki/天气预报
+
+# 远程控制
+* [远程控制][remote_action]
+[remote_action]:https://github.com/woyong/docs/wiki/远程控制
