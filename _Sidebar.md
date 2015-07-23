@@ -160,7 +160,5 @@
 # 远程控制
 * [远程控制][remote_action]
 [remote_action]:https://github.com/woyong/docs/wiki/远程控制
-
-# 远程控制指令状态
 * [远程控制指令状态][get_device_action]
 [get_device_action]:https://github.com/woyong/docs/wiki/远程控制指令状态
