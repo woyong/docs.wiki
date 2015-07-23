@@ -57,6 +57,8 @@
 
 * [用户绑定设备][user_device_combine]
 * [查询用户绑定设备][user_device_combine_query]
+* [获取设备UI][get_deviecs_ui]
+[get_deviecs_ui]:https://github.com/woyong/docs/wiki/获取设备UI
 
 [user_device_combine]:https://github.com/woyong/docs/wiki/用户绑定设备
 [user_device_combine_query]:https://github.com/woyong/docs/wiki/查询用户绑定设备
