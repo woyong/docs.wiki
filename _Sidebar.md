@@ -164,3 +164,7 @@
 [remote_action]:https://github.com/woyong/docs/wiki/远程控制
 * [远程控制指令状态][get_device_action]
 [get_device_action]:https://github.com/woyong/docs/wiki/远程控制指令状态
+
+# 腾讯视频
+* [邀请联系人加入视频通话][facetime_invitation]
+[facetime_invitation]:https://github.com/woyong/docs/wiki/邀请联系人加入视频通话
