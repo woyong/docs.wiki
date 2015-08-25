@@ -168,4 +168,4 @@
 # 腾讯视频
 * [邀请联系人加入视频通话][facetime_invitation]
 [facetime_invitation]:https://github.com/woyong/docs/wiki/邀请联系人加入视频通话
-[facetime_invitation]:https://github.com/woyong/docs/wiki/上报终端能力
+[facetime_post_ability]:https://github.com/woyong/docs/wiki/上报终端能力
