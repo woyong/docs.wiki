@@ -115,6 +115,9 @@
   [qiniu_uptoken]:https://github.com/woyong/docs/wiki/获取qiniu上传token
 
 # Moment
+* [发布安防moment][post_secure_moment]
+[post_secure_moment]:https://github.com/woyong/docs/wiki/发布安防moment]
+
 * [获取timeline][timeline]
 
 [timeline]: https://github.com/woyong/docs/wiki/TimeLine
