@@ -2,15 +2,15 @@
     Authorization: Bearer <token>
     Content-Type: application/json
 
-** Request Body **
+**Request Body**
 
 ```json
 {
-    "pictures":[""],
+    "pictures":["图片qiniu key"],
     "videos":[
         {
-            "src": "",
-            "snapshot":""
+            "src": "视频qiniu key",
+            "snapshot":"视频截图 qiniu key"
         }
     ]
 }
