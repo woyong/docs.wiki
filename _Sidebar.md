@@ -105,6 +105,9 @@
 [get_contact_privacy]:https://github.com/woyong/docs/wiki/用户查找联系人隐私信息权限
 [get_device_admin]:https://github.com/woyong/docs/wiki/获取设备管理员列表
 
+* [设置设备安防监护人][put_secure_guardian]
+[put_secure_guardian]:https://github.com/woyong/docs/wiki/设置设备安防监护人
+
 # 百度推送
 * [百度推送绑定用户信息][baidu_push]
 
@@ -116,7 +119,7 @@
 
 # Moment
 * [发布安防moment][post_secure_moment]
-[post_secure_moment]:https://github.com/woyong/docs/wiki/发布安防moment]
+[post_secure_moment]:https://github.com/woyong/docs/wiki/发布安防moment
 
 * [获取timeline][timeline]
 
