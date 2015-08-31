@@ -122,7 +122,7 @@
 [post_secure_moment]:https://github.com/woyong/docs/wiki/发布安防moment
 
 * [获取安防moment信息][get_secure_moment]
-[get_secure_moment]:https://github.com/woyong/docs/wiki/获取安防moment信息]
+[get_secure_moment]:https://github.com/woyong/docs/wiki/获取安防moment信息
 
 * [获取timeline][timeline]
 
