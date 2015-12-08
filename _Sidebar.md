@@ -190,6 +190,6 @@
 * [修改相框名称][update_rom_name]
 [update_rom_name]:https://github.com/woyong/docs/wiki/%E4%BF%AE%E6%94%B9%E7%9B%B8%E6%A1%86%E5%90%8D%E7%A7%B0
 * [解除绑定][unbind_rom]
-[unbind_rom]:
+[unbind_rom]:https://github.com/woyong/docs/wiki/%E8%A7%A3%E9%99%A4%E7%BB%91%E5%AE%9A
 * [取得绑定的相框][get_bind_rom]
 [get_bind_rom]:
