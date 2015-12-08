@@ -183,3 +183,9 @@
 [facetime_invitation]:https://github.com/woyong/docs/wiki/邀请联系人加入视频通话
 * [上报终端能力][post_ability]
 [post_ability]:https://github.com/woyong/docs/wiki/上报终端能力
+
+#水滴宝宝
+* [绑定松鼠相框][bind_ss_apply]
+* [修改相框名称][update_rom_name]
+* [解除绑定][unbind_rom]
+* [取得绑定的相框][get_bind_rom]
