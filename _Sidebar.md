@@ -192,4 +192,4 @@
 * [解除绑定][unbind_rom]
 [unbind_rom]:https://github.com/woyong/docs/wiki/%E8%A7%A3%E9%99%A4%E7%BB%91%E5%AE%9A
 * [取得绑定的相框][get_bind_rom]
-[get_bind_rom]:
+[get_bind_rom]:https://github.com/woyong/docs/wiki/%E5%8F%96%E5%BE%97%E7%BB%91%E5%AE%9A%E7%9A%84%E7%9B%B8%E6%A1%86
