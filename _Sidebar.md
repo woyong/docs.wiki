@@ -188,5 +188,6 @@
 * [绑定松鼠相框][bind_ss_apply]
 [bind_ss_apply]:https://github.com/woyong/docs/wiki/%E7%BB%91%E5%AE%9A%E6%9D%BE%E9%BC%A0%E7%9B%B8%E6%A1%86
 * [修改相框名称][update_rom_name]
+[update_rom_name]:https://github.com/woyong/docs/wiki/%E4%BF%AE%E6%94%B9%E7%9B%B8%E6%A1%86%E5%90%8D%E7%A7%B0
 * [解除绑定][unbind_rom]
 * [取得绑定的相框][get_bind_rom]
