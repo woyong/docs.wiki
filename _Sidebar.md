@@ -199,3 +199,5 @@
 [request_upload_id]:https://github.com/woyong/docs/wiki/requestUploadId
 * [AddMedia][add_media]
 [add_media]:https://github.com/woyong/docs/wiki/AddMedia
+* [CopyMedia][copy_media]
+[copy_media]:https://github.com/woyong/docs/wiki/CopyMedia
