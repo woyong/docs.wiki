@@ -195,5 +195,5 @@
 [get_bind_rom]:https://github.com/woyong/docs/wiki/%E5%8F%96%E5%BE%97%E7%BB%91%E5%AE%9A%E7%9A%84%E7%9B%B8%E6%A1%86
 * [上传media][upload_media]
 [upload_media]:https://github.com/woyong/docs/wiki/%E4%B8%8A%E4%BC%A0media
-*[requestUploadId][request_upload_id]
+* [requestUploadId][request_upload_id]
 [request_upload_id]:https://github.com/woyong/docs/wiki/requestUploadId
