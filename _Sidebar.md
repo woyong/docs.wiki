@@ -196,4 +196,4 @@
 * [上传media][upload_media]
 [upload_media]:https://github.com/woyong/docs/wiki/%E4%B8%8A%E4%BC%A0media
 *[requestUploadId][request_upload_id]
-* [request_upload_id]:https://github.com/woyong/docs/wiki/requestUploadId
+[request_upload_id]:https://github.com/woyong/docs/wiki/requestUploadId
