@@ -201,3 +201,5 @@
 [add_media]:https://github.com/woyong/docs/wiki/AddMedia
 * [CopyMedia][copy_media]
 [copy_media]:https://github.com/woyong/docs/wiki/CopyMedia
+* [有声影集-创建][create_album]
+[create_album]:https://github.com/woyong/docs/wiki/%E6%9C%89%E5%A3%B0%E5%BD%B1%E9%9B%86-%E5%88%9B%E5%BB%BA
