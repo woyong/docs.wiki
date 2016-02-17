@@ -207,3 +207,5 @@
 [modify_album]:https://github.com/woyong/docs/wiki/%E6%9C%89%E5%A3%B0%E5%BD%B1%E9%9B%86-%E4%BF%AE%E6%94%B9
 * [修改背景主题][modify_background_theme]
 [modify_background_theme]:https://github.com/woyong/docs/wiki/%E4%BF%AE%E6%94%B9%E8%83%8C%E6%99%AF%E4%B8%BB%E9%A2%98
+* [查询宝宝照片、记录、访问][get_child_visit]
+[get_child_visit]:https://github.com/woyong/docs/wiki/%E6%9F%A5%E8%AF%A2%E5%AE%9D%E5%AE%9D%E7%85%A7%E7%89%87%E3%80%81%E8%AE%B0%E5%BD%95%E3%80%81%E8%AE%BF%E9%97%AE
